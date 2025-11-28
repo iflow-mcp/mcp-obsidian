@@ -1,5 +1,5 @@
 {
-	"name": "mcp-obsidian",
+	"name": "@iflow-mcp/mcp-obsidian",
 	"version": "1.0.0",
 	"description": "Model Context Protocol server for Obsidian Vaults",
 	"author": "Henry Mao (https://calclavia.com)",
